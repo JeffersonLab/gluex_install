@@ -2,7 +2,7 @@
 dnf -y update
 dnf -y install epel-release
 dnf -y install dnf-plugins-core
-yum -y install https://osg-htc.org
+dnf -y install https://repo.osg-htc.org/osg/26-main/osg-26-main-el9-release-latest.rpm
 #dnf config-manager --set-enabled PowerTools
 #dnf config-manager --set-enabled powertools
 dnf config-manager --set-enabled crb
