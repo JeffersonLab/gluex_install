@@ -33,4 +33,7 @@ isDockerBuildkit(){
 isKanikoBuild(){
     [[ -d "/kaniko" ]]
 }
-if isDockerBuildkit || isKanikoBuild; then source /gluex_install/gluex_prereqs_postprocessor.sh ; fi
+isBuildahBuild(){
+    [[ "${container:-}" == "buildah" ]]
+}
+if isDockerBuildkit || isKanikoBuild || isBuildahBuild; then source /gluex_install/gluex_prereqs_postprocessor.sh ; fi
